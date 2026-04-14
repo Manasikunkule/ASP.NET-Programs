@@ -1,0 +1,7 @@
+E:\.net_practice\ForEachLoop\bin\Debug\ForEachLoop.exe.config
+E:\.net_practice\ForEachLoop\bin\Debug\ForEachLoop.exe
+E:\.net_practice\ForEachLoop\bin\Debug\ForEachLoop.pdb
+E:\.net_practice\ForEachLoop\obj\Debug\ForEachLoop.csproj.AssemblyReference.cache
+E:\.net_practice\ForEachLoop\obj\Debug\ForEachLoop.csproj.CoreCompileInputs.cache
+E:\.net_practice\ForEachLoop\obj\Debug\ForEachLoop.exe
+E:\.net_practice\ForEachLoop\obj\Debug\ForEachLoop.pdb

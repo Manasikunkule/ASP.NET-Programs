@@ -1,0 +1,7 @@
+E:\.net_practice\Ststic_const\bin\Debug\Ststic_const.exe.config
+E:\.net_practice\Ststic_const\bin\Debug\Ststic_const.exe
+E:\.net_practice\Ststic_const\bin\Debug\Ststic_const.pdb
+E:\.net_practice\Ststic_const\obj\Debug\Ststic_const.csproj.AssemblyReference.cache
+E:\.net_practice\Ststic_const\obj\Debug\Ststic_const.csproj.CoreCompileInputs.cache
+E:\.net_practice\Ststic_const\obj\Debug\Ststic_const.exe
+E:\.net_practice\Ststic_const\obj\Debug\Ststic_const.pdb

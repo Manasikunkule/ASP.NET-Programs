@@ -1,0 +1,7 @@
+E:\.net_practice\Letter_Count\bin\Debug\Letter_Count.exe.config
+E:\.net_practice\Letter_Count\bin\Debug\Letter_Count.exe
+E:\.net_practice\Letter_Count\bin\Debug\Letter_Count.pdb
+E:\.net_practice\Letter_Count\obj\Debug\Letter_Count.csproj.AssemblyReference.cache
+E:\.net_practice\Letter_Count\obj\Debug\Letter_Count.csproj.CoreCompileInputs.cache
+E:\.net_practice\Letter_Count\obj\Debug\Letter_Count.exe
+E:\.net_practice\Letter_Count\obj\Debug\Letter_Count.pdb

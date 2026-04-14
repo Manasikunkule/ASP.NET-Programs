@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayOne\bin\Debug\ArrayOne.exe.config
+E:\.net_practice\ArrayOne\bin\Debug\ArrayOne.exe
+E:\.net_practice\ArrayOne\bin\Debug\ArrayOne.pdb
+E:\.net_practice\ArrayOne\obj\Debug\ArrayOne.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayOne\obj\Debug\ArrayOne.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayOne\obj\Debug\ArrayOne.exe
+E:\.net_practice\ArrayOne\obj\Debug\ArrayOne.pdb

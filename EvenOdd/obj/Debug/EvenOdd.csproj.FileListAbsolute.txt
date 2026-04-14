@@ -1,0 +1,7 @@
+E:\.net_practice\EvenOdd\obj\Debug\EvenOdd.csproj.AssemblyReference.cache
+E:\.net_practice\EvenOdd\obj\Debug\EvenOdd.csproj.CoreCompileInputs.cache
+E:\.net_practice\EvenOdd\bin\Debug\EvenOdd.exe.config
+E:\.net_practice\EvenOdd\bin\Debug\EvenOdd.exe
+E:\.net_practice\EvenOdd\bin\Debug\EvenOdd.pdb
+E:\.net_practice\EvenOdd\obj\Debug\EvenOdd.exe
+E:\.net_practice\EvenOdd\obj\Debug\EvenOdd.pdb

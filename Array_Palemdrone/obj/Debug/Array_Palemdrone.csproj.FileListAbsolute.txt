@@ -1,0 +1,7 @@
+E:\.net_practice\Array_Palemdrone\bin\Debug\Array_Palemdrone.exe.config
+E:\.net_practice\Array_Palemdrone\bin\Debug\Array_Palemdrone.exe
+E:\.net_practice\Array_Palemdrone\bin\Debug\Array_Palemdrone.pdb
+E:\.net_practice\Array_Palemdrone\obj\Debug\Array_Palemdrone.csproj.AssemblyReference.cache
+E:\.net_practice\Array_Palemdrone\obj\Debug\Array_Palemdrone.csproj.CoreCompileInputs.cache
+E:\.net_practice\Array_Palemdrone\obj\Debug\Array_Palemdrone.exe
+E:\.net_practice\Array_Palemdrone\obj\Debug\Array_Palemdrone.pdb

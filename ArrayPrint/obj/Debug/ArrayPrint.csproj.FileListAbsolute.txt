@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayPrint\bin\Debug\ArrayPrint.exe.config
+E:\.net_practice\ArrayPrint\bin\Debug\ArrayPrint.exe
+E:\.net_practice\ArrayPrint\bin\Debug\ArrayPrint.pdb
+E:\.net_practice\ArrayPrint\obj\Debug\ArrayPrint.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayPrint\obj\Debug\ArrayPrint.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayPrint\obj\Debug\ArrayPrint.exe
+E:\.net_practice\ArrayPrint\obj\Debug\ArrayPrint.pdb

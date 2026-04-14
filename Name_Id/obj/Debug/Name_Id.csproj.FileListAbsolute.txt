@@ -1,0 +1,7 @@
+E:\.net_practice\Name_Id\bin\Debug\Name_Id.exe.config
+E:\.net_practice\Name_Id\bin\Debug\Name_Id.exe
+E:\.net_practice\Name_Id\bin\Debug\Name_Id.pdb
+E:\.net_practice\Name_Id\obj\Debug\Name_Id.csproj.AssemblyReference.cache
+E:\.net_practice\Name_Id\obj\Debug\Name_Id.csproj.CoreCompileInputs.cache
+E:\.net_practice\Name_Id\obj\Debug\Name_Id.exe
+E:\.net_practice\Name_Id\obj\Debug\Name_Id.pdb

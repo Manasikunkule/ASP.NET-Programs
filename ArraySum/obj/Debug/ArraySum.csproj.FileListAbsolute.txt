@@ -1,0 +1,7 @@
+E:\.net_practice\ArraySum\bin\Debug\ArraySum.exe.config
+E:\.net_practice\ArraySum\bin\Debug\ArraySum.exe
+E:\.net_practice\ArraySum\bin\Debug\ArraySum.pdb
+E:\.net_practice\ArraySum\obj\Debug\ArraySum.csproj.AssemblyReference.cache
+E:\.net_practice\ArraySum\obj\Debug\ArraySum.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArraySum\obj\Debug\ArraySum.exe
+E:\.net_practice\ArraySum\obj\Debug\ArraySum.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Reverse_String_arrray\bin\Debug\Reverse_String_arrray.exe.config
+E:\.net_practice\Reverse_String_arrray\bin\Debug\Reverse_String_arrray.exe
+E:\.net_practice\Reverse_String_arrray\bin\Debug\Reverse_String_arrray.pdb
+E:\.net_practice\Reverse_String_arrray\obj\Debug\Reverse_String_arrray.csproj.AssemblyReference.cache
+E:\.net_practice\Reverse_String_arrray\obj\Debug\Reverse_String_arrray.csproj.CoreCompileInputs.cache
+E:\.net_practice\Reverse_String_arrray\obj\Debug\Reverse_String_arrray.exe
+E:\.net_practice\Reverse_String_arrray\obj\Debug\Reverse_String_arrray.pdb

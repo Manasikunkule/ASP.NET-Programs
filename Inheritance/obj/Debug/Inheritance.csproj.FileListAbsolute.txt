@@ -1,0 +1,7 @@
+E:\.net_practice\Inheritance\bin\Debug\Inheritance.exe.config
+E:\.net_practice\Inheritance\bin\Debug\Inheritance.exe
+E:\.net_practice\Inheritance\bin\Debug\Inheritance.pdb
+E:\.net_practice\Inheritance\obj\Debug\Inheritance.csproj.AssemblyReference.cache
+E:\.net_practice\Inheritance\obj\Debug\Inheritance.csproj.CoreCompileInputs.cache
+E:\.net_practice\Inheritance\obj\Debug\Inheritance.exe
+E:\.net_practice\Inheritance\obj\Debug\Inheritance.pdb

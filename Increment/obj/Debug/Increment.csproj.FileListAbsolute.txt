@@ -1,0 +1,7 @@
+E:\.net_practice\Increment\bin\Debug\Increment.exe.config
+E:\.net_practice\Increment\bin\Debug\Increment.exe
+E:\.net_practice\Increment\bin\Debug\Increment.pdb
+E:\.net_practice\Increment\obj\Debug\Increment.csproj.AssemblyReference.cache
+E:\.net_practice\Increment\obj\Debug\Increment.csproj.CoreCompileInputs.cache
+E:\.net_practice\Increment\obj\Debug\Increment.exe
+E:\.net_practice\Increment\obj\Debug\Increment.pdb

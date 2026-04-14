@@ -1,0 +1,7 @@
+E:\.net_practice\Start\bin\Debug\Start.exe.config
+E:\.net_practice\Start\bin\Debug\Start.exe
+E:\.net_practice\Start\bin\Debug\Start.pdb
+E:\.net_practice\Start\obj\Debug\Start.csproj.AssemblyReference.cache
+E:\.net_practice\Start\obj\Debug\Start.csproj.CoreCompileInputs.cache
+E:\.net_practice\Start\obj\Debug\Start.exe
+E:\.net_practice\Start\obj\Debug\Start.pdb

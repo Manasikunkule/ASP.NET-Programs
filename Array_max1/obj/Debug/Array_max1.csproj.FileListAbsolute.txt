@@ -1,0 +1,7 @@
+E:\.net_practice\Array_max1\bin\Debug\Array_max1.exe.config
+E:\.net_practice\Array_max1\bin\Debug\Array_max1.exe
+E:\.net_practice\Array_max1\bin\Debug\Array_max1.pdb
+E:\.net_practice\Array_max1\obj\Debug\Array_max1.csproj.AssemblyReference.cache
+E:\.net_practice\Array_max1\obj\Debug\Array_max1.csproj.CoreCompileInputs.cache
+E:\.net_practice\Array_max1\obj\Debug\Array_max1.exe
+E:\.net_practice\Array_max1\obj\Debug\Array_max1.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Factorial\obj\Debug\Factorial.csproj.AssemblyReference.cache
+E:\.net_practice\Factorial\obj\Debug\Factorial.csproj.CoreCompileInputs.cache
+E:\.net_practice\Factorial\bin\Debug\Factorial.exe.config
+E:\.net_practice\Factorial\bin\Debug\Factorial.exe
+E:\.net_practice\Factorial\bin\Debug\Factorial.pdb
+E:\.net_practice\Factorial\obj\Debug\Factorial.exe
+E:\.net_practice\Factorial\obj\Debug\Factorial.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayDuplicate\bin\Debug\ArrayDuplicate.exe.config
+E:\.net_practice\ArrayDuplicate\bin\Debug\ArrayDuplicate.exe
+E:\.net_practice\ArrayDuplicate\bin\Debug\ArrayDuplicate.pdb
+E:\.net_practice\ArrayDuplicate\obj\Debug\ArrayDuplicate.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayDuplicate\obj\Debug\ArrayDuplicate.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayDuplicate\obj\Debug\ArrayDuplicate.exe
+E:\.net_practice\ArrayDuplicate\obj\Debug\ArrayDuplicate.pdb

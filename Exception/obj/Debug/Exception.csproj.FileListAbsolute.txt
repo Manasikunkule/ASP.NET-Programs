@@ -1,0 +1,7 @@
+E:\.net_practice\Exception\bin\Debug\Exception.exe.config
+E:\.net_practice\Exception\bin\Debug\Exception.exe
+E:\.net_practice\Exception\bin\Debug\Exception.pdb
+E:\.net_practice\Exception\obj\Debug\Exception.csproj.AssemblyReference.cache
+E:\.net_practice\Exception\obj\Debug\Exception.csproj.CoreCompileInputs.cache
+E:\.net_practice\Exception\obj\Debug\Exception.exe
+E:\.net_practice\Exception\obj\Debug\Exception.pdb

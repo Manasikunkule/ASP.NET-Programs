@@ -1,0 +1,7 @@
+E:\.net_practice\Class\bin\Debug\Class.exe.config
+E:\.net_practice\Class\bin\Debug\Class.exe
+E:\.net_practice\Class\bin\Debug\Class.pdb
+E:\.net_practice\Class\obj\Debug\Car.csproj.AssemblyReference.cache
+E:\.net_practice\Class\obj\Debug\Car.csproj.CoreCompileInputs.cache
+E:\.net_practice\Class\obj\Debug\Class.exe
+E:\.net_practice\Class\obj\Debug\Class.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Copy_const\bin\Debug\Copy_const.exe.config
+E:\.net_practice\Copy_const\bin\Debug\Copy_const.exe
+E:\.net_practice\Copy_const\bin\Debug\Copy_const.pdb
+E:\.net_practice\Copy_const\obj\Debug\Copy_const.csproj.AssemblyReference.cache
+E:\.net_practice\Copy_const\obj\Debug\Copy_const.csproj.CoreCompileInputs.cache
+E:\.net_practice\Copy_const\obj\Debug\Copy_const.exe
+E:\.net_practice\Copy_const\obj\Debug\Copy_const.pdb

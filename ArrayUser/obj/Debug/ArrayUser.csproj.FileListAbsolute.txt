@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayUser\bin\Debug\ArrayUser.exe.config
+E:\.net_practice\ArrayUser\bin\Debug\ArrayUser.exe
+E:\.net_practice\ArrayUser\bin\Debug\ArrayUser.pdb
+E:\.net_practice\ArrayUser\obj\Debug\ArrayUser.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayUser\obj\Debug\ArrayUser.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayUser\obj\Debug\ArrayUser.exe
+E:\.net_practice\ArrayUser\obj\Debug\ArrayUser.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Array_Count_EvenOdd\bin\Debug\Array_Count_EvenOdd.exe.config
+E:\.net_practice\Array_Count_EvenOdd\bin\Debug\Array_Count_EvenOdd.exe
+E:\.net_practice\Array_Count_EvenOdd\bin\Debug\Array_Count_EvenOdd.pdb
+E:\.net_practice\Array_Count_EvenOdd\obj\Debug\Array_Count_EvenOdd.csproj.AssemblyReference.cache
+E:\.net_practice\Array_Count_EvenOdd\obj\Debug\Array_Count_EvenOdd.csproj.CoreCompileInputs.cache
+E:\.net_practice\Array_Count_EvenOdd\obj\Debug\Array_Count_EvenOdd.exe
+E:\.net_practice\Array_Count_EvenOdd\obj\Debug\Array_Count_EvenOdd.pdb

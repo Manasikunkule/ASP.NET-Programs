@@ -1,0 +1,7 @@
+E:\.net_practice\Exception_Manual_Throw\bin\Debug\Exception_Manual_Throw.exe.config
+E:\.net_practice\Exception_Manual_Throw\bin\Debug\Exception_Manual_Throw.exe
+E:\.net_practice\Exception_Manual_Throw\bin\Debug\Exception_Manual_Throw.pdb
+E:\.net_practice\Exception_Manual_Throw\obj\Debug\Exception_Manual_Throw.csproj.AssemblyReference.cache
+E:\.net_practice\Exception_Manual_Throw\obj\Debug\Exception_Manual_Throw.csproj.CoreCompileInputs.cache
+E:\.net_practice\Exception_Manual_Throw\obj\Debug\Exception_Manual_Throw.exe
+E:\.net_practice\Exception_Manual_Throw\obj\Debug\Exception_Manual_Throw.pdb

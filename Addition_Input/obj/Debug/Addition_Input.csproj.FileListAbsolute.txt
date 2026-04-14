@@ -1,0 +1,7 @@
+E:\.net_practice\Addition_Input\bin\Debug\Addition_Input.exe.config
+E:\.net_practice\Addition_Input\bin\Debug\Addition_Input.exe
+E:\.net_practice\Addition_Input\bin\Debug\Addition_Input.pdb
+E:\.net_practice\Addition_Input\obj\Debug\Addition_Input.csproj.AssemblyReference.cache
+E:\.net_practice\Addition_Input\obj\Debug\Addition_Input.csproj.CoreCompileInputs.cache
+E:\.net_practice\Addition_Input\obj\Debug\Addition_Input.exe
+E:\.net_practice\Addition_Input\obj\Debug\Addition_Input.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Numbers_To_Words\bin\Debug\Numbers_To_Words.exe.config
+E:\.net_practice\Numbers_To_Words\bin\Debug\Numbers_To_Words.exe
+E:\.net_practice\Numbers_To_Words\bin\Debug\Numbers_To_Words.pdb
+E:\.net_practice\Numbers_To_Words\obj\Debug\Numbers_To_Words.csproj.AssemblyReference.cache
+E:\.net_practice\Numbers_To_Words\obj\Debug\Numbers_To_Words.csproj.CoreCompileInputs.cache
+E:\.net_practice\Numbers_To_Words\obj\Debug\Numbers_To_Words.exe
+E:\.net_practice\Numbers_To_Words\obj\Debug\Numbers_To_Words.pdb

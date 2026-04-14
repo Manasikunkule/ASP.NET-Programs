@@ -1,0 +1,7 @@
+E:\.net_practice\Multiplication_Table\bin\Debug\Multiplication_Table.exe.config
+E:\.net_practice\Multiplication_Table\bin\Debug\Multiplication_Table.exe
+E:\.net_practice\Multiplication_Table\bin\Debug\Multiplication_Table.pdb
+E:\.net_practice\Multiplication_Table\obj\Debug\Multiplication_Table.csproj.AssemblyReference.cache
+E:\.net_practice\Multiplication_Table\obj\Debug\Multiplication_Table.csproj.CoreCompileInputs.cache
+E:\.net_practice\Multiplication_Table\obj\Debug\Multiplication_Table.exe
+E:\.net_practice\Multiplication_Table\obj\Debug\Multiplication_Table.pdb

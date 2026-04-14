@@ -1,0 +1,7 @@
+E:\.net_practice\Str_Frequency_Word\bin\Debug\Str_Frequency_Word.exe.config
+E:\.net_practice\Str_Frequency_Word\bin\Debug\Str_Frequency_Word.exe
+E:\.net_practice\Str_Frequency_Word\bin\Debug\Str_Frequency_Word.pdb
+E:\.net_practice\Str_Frequency_Word\obj\Debug\Str_Frequency_Word.csproj.AssemblyReference.cache
+E:\.net_practice\Str_Frequency_Word\obj\Debug\Str_Frequency_Word.csproj.CoreCompileInputs.cache
+E:\.net_practice\Str_Frequency_Word\obj\Debug\Str_Frequency_Word.exe
+E:\.net_practice\Str_Frequency_Word\obj\Debug\Str_Frequency_Word.pdb

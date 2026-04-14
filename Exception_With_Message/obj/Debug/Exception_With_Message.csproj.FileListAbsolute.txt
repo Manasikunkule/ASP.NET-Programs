@@ -1,0 +1,7 @@
+E:\.net_practice\Exception_With_Message\bin\Debug\Exception_With_Message.exe.config
+E:\.net_practice\Exception_With_Message\bin\Debug\Exception_With_Message.exe
+E:\.net_practice\Exception_With_Message\bin\Debug\Exception_With_Message.pdb
+E:\.net_practice\Exception_With_Message\obj\Debug\Exception_With_Message.csproj.AssemblyReference.cache
+E:\.net_practice\Exception_With_Message\obj\Debug\Exception_With_Message.csproj.CoreCompileInputs.cache
+E:\.net_practice\Exception_With_Message\obj\Debug\Exception_With_Message.exe
+E:\.net_practice\Exception_With_Message\obj\Debug\Exception_With_Message.pdb

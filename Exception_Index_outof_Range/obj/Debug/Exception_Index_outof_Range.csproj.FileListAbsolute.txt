@@ -1,0 +1,7 @@
+E:\.net_practice\Exception_Index_outof_Range\bin\Debug\Exception_Index_outof_Range.exe.config
+E:\.net_practice\Exception_Index_outof_Range\bin\Debug\Exception_Index_outof_Range.exe
+E:\.net_practice\Exception_Index_outof_Range\bin\Debug\Exception_Index_outof_Range.pdb
+E:\.net_practice\Exception_Index_outof_Range\obj\Debug\Exception_Index_outof_Range.csproj.AssemblyReference.cache
+E:\.net_practice\Exception_Index_outof_Range\obj\Debug\Exception_Index_outof_Range.csproj.CoreCompileInputs.cache
+E:\.net_practice\Exception_Index_outof_Range\obj\Debug\Exception_Index_outof_Range.exe
+E:\.net_practice\Exception_Index_outof_Range\obj\Debug\Exception_Index_outof_Range.pdb

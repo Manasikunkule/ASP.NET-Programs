@@ -1,0 +1,7 @@
+E:\.net_practice\Prime_number\bin\Debug\Prime_number.exe.config
+E:\.net_practice\Prime_number\bin\Debug\Prime_number.exe
+E:\.net_practice\Prime_number\bin\Debug\Prime_number.pdb
+E:\.net_practice\Prime_number\obj\Debug\Prime_number.csproj.AssemblyReference.cache
+E:\.net_practice\Prime_number\obj\Debug\Prime_number.csproj.CoreCompileInputs.cache
+E:\.net_practice\Prime_number\obj\Debug\Prime_number.exe
+E:\.net_practice\Prime_number\obj\Debug\Prime_number.pdb

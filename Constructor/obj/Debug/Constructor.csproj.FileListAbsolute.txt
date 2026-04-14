@@ -1,0 +1,7 @@
+E:\.net_practice\Constructor\obj\Debug\Constructor.csproj.AssemblyReference.cache
+E:\.net_practice\Constructor\obj\Debug\Constructor.csproj.CoreCompileInputs.cache
+E:\.net_practice\Constructor\bin\Debug\Constructor.exe.config
+E:\.net_practice\Constructor\bin\Debug\Constructor.exe
+E:\.net_practice\Constructor\bin\Debug\Constructor.pdb
+E:\.net_practice\Constructor\obj\Debug\Constructor.exe
+E:\.net_practice\Constructor\obj\Debug\Constructor.pdb

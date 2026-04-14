@@ -1,0 +1,7 @@
+E:\.net_practice\Palimdrome\bin\Debug\Palimdrome.exe.config
+E:\.net_practice\Palimdrome\bin\Debug\Palimdrome.exe
+E:\.net_practice\Palimdrome\bin\Debug\Palimdrome.pdb
+E:\.net_practice\Palimdrome\obj\Debug\Palimdrome.csproj.AssemblyReference.cache
+E:\.net_practice\Palimdrome\obj\Debug\Palimdrome.csproj.CoreCompileInputs.cache
+E:\.net_practice\Palimdrome\obj\Debug\Palimdrome.exe
+E:\.net_practice\Palimdrome\obj\Debug\Palimdrome.pdb

@@ -1,0 +1,7 @@
+E:\.net_practice\Student_Mark_Management\bin\Debug\Student_Mark_Management.exe.config
+E:\.net_practice\Student_Mark_Management\bin\Debug\Student_Mark_Management.exe
+E:\.net_practice\Student_Mark_Management\bin\Debug\Student_Mark_Management.pdb
+E:\.net_practice\Student_Mark_Management\obj\Debug\Student_Mark_Management.csproj.AssemblyReference.cache
+E:\.net_practice\Student_Mark_Management\obj\Debug\Student_Mark_Management.csproj.CoreCompileInputs.cache
+E:\.net_practice\Student_Mark_Management\obj\Debug\Student_Mark_Management.exe
+E:\.net_practice\Student_Mark_Management\obj\Debug\Student_Mark_Management.pdb

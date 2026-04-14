@@ -1,0 +1,7 @@
+E:\.net_practice\Encaplusation_ops\bin\Debug\Encaplusation_ops.exe.config
+E:\.net_practice\Encaplusation_ops\bin\Debug\Encaplusation_ops.exe
+E:\.net_practice\Encaplusation_ops\bin\Debug\Encaplusation_ops.pdb
+E:\.net_practice\Encaplusation_ops\obj\Debug\Encaplusation_ops.csproj.AssemblyReference.cache
+E:\.net_practice\Encaplusation_ops\obj\Debug\Encaplusation_ops.csproj.CoreCompileInputs.cache
+E:\.net_practice\Encaplusation_ops\obj\Debug\Encaplusation_ops.exe
+E:\.net_practice\Encaplusation_ops\obj\Debug\Encaplusation_ops.pdb

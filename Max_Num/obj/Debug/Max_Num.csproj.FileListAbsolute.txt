@@ -1,0 +1,7 @@
+E:\.net_practice\Max_Num\bin\Debug\Max_Num.exe.config
+E:\.net_practice\Max_Num\bin\Debug\Max_Num.exe
+E:\.net_practice\Max_Num\bin\Debug\Max_Num.pdb
+E:\.net_practice\Max_Num\obj\Debug\Max_Num.csproj.AssemblyReference.cache
+E:\.net_practice\Max_Num\obj\Debug\Max_Num.csproj.CoreCompileInputs.cache
+E:\.net_practice\Max_Num\obj\Debug\Max_Num.exe
+E:\.net_practice\Max_Num\obj\Debug\Max_Num.pdb

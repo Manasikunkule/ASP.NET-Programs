@@ -1,0 +1,7 @@
+E:\.net_practice\Single_inherite\bin\Debug\Single_inherite.exe.config
+E:\.net_practice\Single_inherite\bin\Debug\Single_inherite.exe
+E:\.net_practice\Single_inherite\bin\Debug\Single_inherite.pdb
+E:\.net_practice\Single_inherite\obj\Debug\Single_inherite.csproj.AssemblyReference.cache
+E:\.net_practice\Single_inherite\obj\Debug\Single_inherite.csproj.CoreCompileInputs.cache
+E:\.net_practice\Single_inherite\obj\Debug\Single_inherite.exe
+E:\.net_practice\Single_inherite\obj\Debug\Single_inherite.pdb

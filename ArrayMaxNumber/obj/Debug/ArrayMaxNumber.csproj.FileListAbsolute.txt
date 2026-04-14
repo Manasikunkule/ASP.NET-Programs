@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayMaxNumber\bin\Debug\ArrayMaxNumber.exe.config
+E:\.net_practice\ArrayMaxNumber\bin\Debug\ArrayMaxNumber.exe
+E:\.net_practice\ArrayMaxNumber\bin\Debug\ArrayMaxNumber.pdb
+E:\.net_practice\ArrayMaxNumber\obj\Debug\ArrayMaxNumber.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayMaxNumber\obj\Debug\ArrayMaxNumber.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayMaxNumber\obj\Debug\ArrayMaxNumber.exe
+E:\.net_practice\ArrayMaxNumber\obj\Debug\ArrayMaxNumber.pdb

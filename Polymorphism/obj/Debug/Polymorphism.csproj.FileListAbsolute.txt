@@ -1,0 +1,7 @@
+E:\.net_practice\Polymorphism\bin\Debug\Polymorphism.exe.config
+E:\.net_practice\Polymorphism\bin\Debug\Polymorphism.exe
+E:\.net_practice\Polymorphism\bin\Debug\Polymorphism.pdb
+E:\.net_practice\Polymorphism\obj\Debug\Polymorphism.csproj.AssemblyReference.cache
+E:\.net_practice\Polymorphism\obj\Debug\Polymorphism.csproj.CoreCompileInputs.cache
+E:\.net_practice\Polymorphism\obj\Debug\Polymorphism.exe
+E:\.net_practice\Polymorphism\obj\Debug\Polymorphism.pdb

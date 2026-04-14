@@ -1,0 +1,7 @@
+E:\.net_practice\ArrayReverse\obj\Debug\ArrayReverse.csproj.AssemblyReference.cache
+E:\.net_practice\ArrayReverse\obj\Debug\ArrayReverse.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArrayReverse\bin\Debug\ArrayReverse.exe.config
+E:\.net_practice\ArrayReverse\bin\Debug\ArrayReverse.exe
+E:\.net_practice\ArrayReverse\bin\Debug\ArrayReverse.pdb
+E:\.net_practice\ArrayReverse\obj\Debug\ArrayReverse.exe
+E:\.net_practice\ArrayReverse\obj\Debug\ArrayReverse.pdb

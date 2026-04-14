@@ -1,0 +1,7 @@
+E:\.net_practice\LargestNumber\bin\Debug\LargestNumber.exe.config
+E:\.net_practice\LargestNumber\bin\Debug\LargestNumber.exe
+E:\.net_practice\LargestNumber\bin\Debug\LargestNumber.pdb
+E:\.net_practice\LargestNumber\obj\Debug\LargestNumber.csproj.AssemblyReference.cache
+E:\.net_practice\LargestNumber\obj\Debug\LargestNumber.csproj.CoreCompileInputs.cache
+E:\.net_practice\LargestNumber\obj\Debug\LargestNumber.exe
+E:\.net_practice\LargestNumber\obj\Debug\LargestNumber.pdb

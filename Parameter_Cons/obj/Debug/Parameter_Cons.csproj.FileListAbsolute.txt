@@ -1,0 +1,7 @@
+E:\.net_practice\Parameter_Cons\bin\Debug\Parameter_Cons.exe.config
+E:\.net_practice\Parameter_Cons\bin\Debug\Parameter_Cons.exe
+E:\.net_practice\Parameter_Cons\bin\Debug\Parameter_Cons.pdb
+E:\.net_practice\Parameter_Cons\obj\Debug\Parameter_Cons.csproj.AssemblyReference.cache
+E:\.net_practice\Parameter_Cons\obj\Debug\Parameter_Cons.csproj.CoreCompileInputs.cache
+E:\.net_practice\Parameter_Cons\obj\Debug\Parameter_Cons.exe
+E:\.net_practice\Parameter_Cons\obj\Debug\Parameter_Cons.pdb

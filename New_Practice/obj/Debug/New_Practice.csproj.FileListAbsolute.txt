@@ -1,0 +1,7 @@
+E:\.net_practice\New_Practice\bin\Debug\New_Practice.exe.config
+E:\.net_practice\New_Practice\bin\Debug\New_Practice.exe
+E:\.net_practice\New_Practice\bin\Debug\New_Practice.pdb
+E:\.net_practice\New_Practice\obj\Debug\New_Practice.csproj.AssemblyReference.cache
+E:\.net_practice\New_Practice\obj\Debug\New_Practice.csproj.CoreCompileInputs.cache
+E:\.net_practice\New_Practice\obj\Debug\New_Practice.exe
+E:\.net_practice\New_Practice\obj\Debug\New_Practice.pdb

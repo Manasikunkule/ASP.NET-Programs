@@ -1,0 +1,7 @@
+E:\.net_practice\Pattern\bin\Debug\Pattern.exe.config
+E:\.net_practice\Pattern\bin\Debug\Pattern.exe
+E:\.net_practice\Pattern\bin\Debug\Pattern.pdb
+E:\.net_practice\Pattern\obj\Debug\Pattern.csproj.AssemblyReference.cache
+E:\.net_practice\Pattern\obj\Debug\Pattern.csproj.CoreCompileInputs.cache
+E:\.net_practice\Pattern\obj\Debug\Pattern.exe
+E:\.net_practice\Pattern\obj\Debug\Pattern.pdb

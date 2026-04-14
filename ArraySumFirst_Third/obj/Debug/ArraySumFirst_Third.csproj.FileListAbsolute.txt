@@ -1,0 +1,7 @@
+E:\.net_practice\ArraySumFirst_Third\bin\Debug\ArraySumFirst_Third.exe.config
+E:\.net_practice\ArraySumFirst_Third\bin\Debug\ArraySumFirst_Third.exe
+E:\.net_practice\ArraySumFirst_Third\bin\Debug\ArraySumFirst_Third.pdb
+E:\.net_practice\ArraySumFirst_Third\obj\Debug\ArraySumFirst_Third.csproj.AssemblyReference.cache
+E:\.net_practice\ArraySumFirst_Third\obj\Debug\ArraySumFirst_Third.csproj.CoreCompileInputs.cache
+E:\.net_practice\ArraySumFirst_Third\obj\Debug\ArraySumFirst_Third.exe
+E:\.net_practice\ArraySumFirst_Third\obj\Debug\ArraySumFirst_Third.pdb
